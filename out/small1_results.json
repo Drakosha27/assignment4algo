@@ -1,0 +1,72 @@
+{
+  "scc" : {
+    "components" : [ [ 6 ], [ 5 ], [ 3 ], [ 4 ], [ 1 ], [ 2 ], [ 0 ] ],
+    "sizes" : [ 1, 1, 1, 1, 1, 1, 1 ],
+    "timeNs" : 11100,
+    "dfsVisits" : 7,
+    "dfsEdgeChecks" : 8
+  },
+  "condensation" : {
+    "nComponents" : 7,
+    "edges" : [ {
+      "from" : 1,
+      "to" : 0,
+      "w" : 1
+    }, {
+      "from" : 6,
+      "to" : 4,
+      "w" : 2
+    }, {
+      "from" : 3,
+      "to" : 1,
+      "w" : 2
+    }, {
+      "from" : 6,
+      "to" : 5,
+      "w" : 4
+    }, {
+      "from" : 2,
+      "to" : 1,
+      "w" : 5
+    }, {
+      "from" : 4,
+      "to" : 2,
+      "w" : 3
+    }, {
+      "from" : 5,
+      "to" : 3,
+      "w" : 1
+    }, {
+      "from" : 4,
+      "to" : 3,
+      "w" : 2
+    } ]
+  },
+  "topo" : {
+    "orderComponents" : [ 6, 4, 5, 2, 3, 1, 0 ],
+    "orderVertices" : [ 0, 1, 2, 3, 4, 5, 6 ],
+    "timeNs" : 10900,
+    "kahnPushes" : 7,
+    "kahnPops" : 7
+  },
+  "dagsp" : {
+    "shortestDistances" : {
+      "0" : 0,
+      "1" : 2,
+      "2" : 4,
+      "3" : 5,
+      "4" : 4,
+      "5" : 6,
+      "6" : 7
+    },
+    "oneShortestPath" : [ 0, 1, 4, 5, 6 ],
+    "criticalLength" : 11,
+    "criticalPath" : [ 0, 1, 3, 5, 6 ],
+    "timeShortestNs" : 11800,
+    "relaxationsShortest" : 7,
+    "timeLongestNs" : 8100,
+    "relaxationsLongest" : 7,
+    "dagNodes" : 7,
+    "originalIsDAG" : true
+  }
+}

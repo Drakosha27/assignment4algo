@@ -1,0 +1,58 @@
+{
+  "scc" : {
+    "components" : [ [ 8 ], [ 7 ], [ 6 ], [ 5, 4, 3 ], [ 2 ], [ 1, 0 ] ],
+    "sizes" : [ 1, 1, 1, 3, 1, 2 ],
+    "timeNs" : 15200,
+    "dfsVisits" : 9,
+    "dfsEdgeChecks" : 10
+  },
+  "condensation" : {
+    "nComponents" : 6,
+    "edges" : [ {
+      "from" : 5,
+      "to" : 4,
+      "w" : 3
+    }, {
+      "from" : 3,
+      "to" : 2,
+      "w" : 4
+    }, {
+      "from" : 1,
+      "to" : 0,
+      "w" : 1
+    }, {
+      "from" : 2,
+      "to" : 1,
+      "w" : 2
+    }, {
+      "from" : 4,
+      "to" : 3,
+      "w" : 2
+    } ]
+  },
+  "topo" : {
+    "orderComponents" : [ 5, 4, 3, 2, 1, 0 ],
+    "orderVertices" : [ 0, 1, 2, 3, 4, 5, 6, 7, 8 ],
+    "timeNs" : 9900,
+    "kahnPushes" : 6,
+    "kahnPops" : 6
+  },
+  "dagsp" : {
+    "shortestDistances" : {
+      "0" : 9,
+      "1" : 8,
+      "2" : 6,
+      "3" : 2,
+      "4" : 0
+    },
+    "oneShortestPath" : [ 4, 3, 2, 1, 0 ],
+    "criticalLength" : 9,
+    "criticalPath" : [ 4, 3, 2, 1, 0 ],
+    "timeShortestNs" : 13200,
+    "relaxationsShortest" : 4,
+    "timeLongestNs" : 7500,
+    "relaxationsLongest" : 4,
+    "dagNodes" : 6,
+    "originalIsDAG" : false
+  }
+}
